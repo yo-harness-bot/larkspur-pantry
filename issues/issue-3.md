@@ -1,0 +1,10 @@
+# larkspur-pantry: new_product larkspur-order-1
+
+Order: larkspur-order-1
+Run: 01a29005-7e5c-705a-9aae-714f25b076d1
+Product: larkspur-pantry
+Kind: new_product
+Request: Customers write to us to skip, pause, cancel, change addresses, swap meals and complain about missing or spoiled items. Build a box desk that handles these tickets end to end in our systems and keeps the kitchen and accounts right. Talk to the team.
+
+<!-- forge-issue order_id=larkspur-order-1 -->
+<!-- forge-issue run_id=01a29005-7e5c-705a-9aae-714f25b076d1 -->
