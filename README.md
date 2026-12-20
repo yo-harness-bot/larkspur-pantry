@@ -1,16 +1,16 @@
 # Larkspur Pantry
 
-Product `larkspur-pantry` version `1.0.0` built by Forge from `mold/v1.0.0.json`.
+Product `larkspur-pantry` version `2.0.0` built by Forge from `mold/v2.0.0.json`.
 
-Issue: #4
+Issue: #5
 
 ## Layout
 
 - `product.json` — product manifest
-- `mold/v1.0.0.json` — discovered mold committed with this release
+- `mold/v2.0.0.json` — discovered mold committed with this release
 - `app/decision.py` — executable decision module generated from the mold
 - `app/server.py` — shared runtime launcher
-- `issues/issue-4.md` — order issue record
+- `issues/issue-5.md` — order issue record
 
 ## Launch
 

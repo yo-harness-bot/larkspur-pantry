@@ -1,8 +1,8 @@
 {
   "decision_module": "app.decision",
   "entrypoint": "app.server",
-  "issue_ref": "#4",
-  "mold": "mold/v1.0.0.json",
+  "issue_ref": "#5",
+  "mold": "mold/v2.0.0.json",
   "product_id": "larkspur-pantry",
   "rules": [
     "R1",
@@ -22,5 +22,5 @@
     "R15"
   ],
   "schema": "forge-product-v1",
-  "version": "1.0.0"
+  "version": "2.0.0"
 }
